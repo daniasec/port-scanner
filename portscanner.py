@@ -25,7 +25,7 @@ filtered_count = 0
 try:
     for port in range(80, 100):
         s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        s.settimeout(0.9)
+        s.settimeout(5)
         print("Scanning the port : {}".format(port))
         result = s.connect_ex((target, port))
 
